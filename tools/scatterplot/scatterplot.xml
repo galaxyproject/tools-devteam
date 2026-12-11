@@ -1,5 +1,9 @@
 <tool id="scatterplot_rpy" name="Scatterplot" version="1.0.3">
   <description>of two numeric columns</description>
+  <edam_operations>
+      <edam_operation>operation_2940</edam_operation> <!-- Scatter plot plotting -->
+  </edam_operations>
+
   <requirements>
     <requirement type="package" version="1.9">numpy</requirement>
     <requirement type="package" version="2.8.5">rpy2</requirement>
